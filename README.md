@@ -14,6 +14,7 @@ Now, following the [KISS principle](https://en.wikipedia.org/wiki/KISS_principle
 
 ##### Warm Up
 
+- [LLMs In Short](https://github.com/Gl00ria/AI_4_US/blob/main/00_Warm_Up/00_LLMs_In_Short.md)
 - [Artificial Intelligence VS Machine Learning](https://github.com/Gl00ria/AI_4_US/blob/main/00_Warm_Up/00_AI_vs_ML.md)
 - [AI Fluency](https://github.com/Gl00ria/AI_4_US/blob/main/00_Warm_Up/00_AI_Fluency.md)
 - [AI Types](https://github.com/Gl00ria/AI_4_US/blob/main/00_Warm_Up/01_AI_Types.md)
