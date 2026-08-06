@@ -45,6 +45,13 @@ Now, following the [KISS principle](https://en.wikipedia.org/wiki/KISS_principle
 
 ---
 
+##### Neural Networks
+
+- [Preceptrons AKA Neurons](https://github.com/Gl00ria/AI_4_US/blob/main/Neural_Networks/00_preceptrons.md)
+- [Multi-Layer Preceptrons 'MLP' AKA Feed-Forward Networks 'FFN'](https://github.com/Gl00ria/AI_4_US/blob/main/Neural_Networks/01_MLP_aka_FFN.md)
+
+---
+
 ##### Generative AI
 
 - [Generative AI Definition](https://github.com/Gl00ria/AI_4_US/blob/main/Generative_AI/00_GenAI_Definition.md)
@@ -116,7 +123,8 @@ Now, following the [KISS principle](https://en.wikipedia.org/wiki/KISS_principle
 
 ##### Scripts
 
-- [Calculate Requirements](https://github.com/Gl00ria/AI_4_US/blob/main/scripts/calc_reqs.py): Roughly estimate the GB required to run a model.
+- [Calculate Requirements](https://github.com/Gl00ria/AI_4_US/blob/main/scripts/calc_reqs.py): Roughly estimate the GBs required to run a model.
+- [Preceptrons Calculator](https://github.com/Gl00ria/AI_4_US/blob/main/scripts/preceptron.py)
 
 ---
 
@@ -126,3 +134,4 @@ Now, following the [KISS principle](https://en.wikipedia.org/wiki/KISS_principle
 - [Python](https://github.com/Gl00ria/AI_4_US/blob/main/Misc/Python.md)
 - [API](https://github.com/Gl00ria/AI_4_US/blob/main/Misc/API.md)
 - [Inference](https://github.com/Gl00ria/AI_4_US/blob/main/Misc/Inference.md)
+- [Logits](https://github.com/Gl00ria/AI_4_US/blob/main/Misc/Logits.md)
