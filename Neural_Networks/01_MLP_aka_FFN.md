@@ -3,6 +3,7 @@
 Remember [Preceptrons AKA Neurons](00_preceptrons.md)? good... its the same but stacked/chained.
 
 ![MLP OR FFN](../assets/MLP.png)
+
 Note the Image above:
 
 1. The First Layer called **Input Layer**
