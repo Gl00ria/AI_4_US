@@ -1,6 +1,6 @@
 # Intro
 
-Whether we like it or not, AI is the future. Yet, if you keep fighting it you will be left behind. So here I will document anything I pass by related to the AI.
+Whether we like it or not, AI is the future. Yet, if you keep fighting it you will be left behind. So here I will document anything I pass by related to AI.
 
 But first, one day I received a question from someone who has zero knowledge about technology.
 The Question is **What is ChatGPT or Deepseek?**
@@ -8,7 +8,7 @@ My answer was, **It's someone who has more knowledge than you, BUT serves you**.
 
 Now, following the [KISS principle](https://en.wikipedia.org/wiki/KISS_principle) we begin.
 
-**BUT!!!** keep in mind, \_work with the AI, rather than copying & pasting with eyes closed
+**BUT!!!** keep in mind, work with AI, rather than copying & pasting with eyes closed. **'BUILD with AI, UPSCALE with Human Experience'**
 
 # ToC
 
