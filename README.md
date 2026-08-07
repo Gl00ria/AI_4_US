@@ -49,6 +49,7 @@ Now, following the [KISS principle](https://en.wikipedia.org/wiki/KISS_principle
 
 - [Preceptrons AKA Neurons](https://github.com/Gl00ria/AI_4_US/blob/main/Neural_Networks/00_preceptrons.md)
 - [Multi-Layer Preceptrons 'MLP' AKA Feed-Forward Networks 'FFN'](https://github.com/Gl00ria/AI_4_US/blob/main/Neural_Networks/01_MLP_aka_FFN.md)
+- [Loos Functions](https://github.com/Gl00ria/AI_4_US/blob/main/Neural_Networks/02_loss_functions.md)
 
 ---
 
@@ -125,6 +126,7 @@ Now, following the [KISS principle](https://en.wikipedia.org/wiki/KISS_principle
 
 - [Calculate Requirements](https://github.com/Gl00ria/AI_4_US/blob/main/scripts/calc_reqs.py): Roughly estimate the GBs required to run a model.
 - [Preceptrons Calculator](https://github.com/Gl00ria/AI_4_US/blob/main/scripts/preceptron.py)
+- [Multi Layer Preceptrons 'MLP'](https://github.com/Gl00ria/AI_4_US/blob/main/scripts/MLP.py)
 
 ---
 
