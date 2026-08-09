@@ -42,6 +42,7 @@ Now, following the [KISS principle](https://en.wikipedia.org/wiki/KISS_principle
 - [Speculative decoding](https://github.com/Gl00ria/AI_4_US/blob/main/LLM_Models/speculative_decoding.md)
 - [Huggingface](https://github.com/Gl00ria/AI_4_US/blob/main/LLM_Models/Huggingface.md)
   - [Hugging Face Model Downloader](https://github.com/bodaay/HuggingFaceModelDownloader)
+- [Models File Format](https://github.com/Gl00ria/AI_4_US/blob/main/LLM_Models/models_file_format.md)
 
 ---
 
