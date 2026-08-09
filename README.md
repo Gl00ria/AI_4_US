@@ -12,7 +12,7 @@ Now, following the [KISS principle](https://en.wikipedia.org/wiki/KISS_principle
 
 # ToC
 
-##### Warm Up
+### Warm Up
 
 - [LLMs In Short](https://github.com/Gl00ria/AI_4_US/blob/main/00_Warm_Up/00_LLMs_In_Short.md)
 - [Artificial Intelligence VS Machine Learning](https://github.com/Gl00ria/AI_4_US/blob/main/00_Warm_Up/00_AI_vs_ML.md)
@@ -30,7 +30,7 @@ Now, following the [KISS principle](https://en.wikipedia.org/wiki/KISS_principle
 
 ---
 
-##### LLM Models Types/Architectures
+### LLM Models Types/Architectures
 
 - [Meaning and Features](https://github.com/Gl00ria/AI_4_US/blob/main/LLM_Models/00_Meaning_and_Features.md)
 - [Dense Models](https://github.com/Gl00ria/AI_4_US/blob/main/LLM_Models/Dense_Models.md)
@@ -45,7 +45,7 @@ Now, following the [KISS principle](https://en.wikipedia.org/wiki/KISS_principle
 
 ---
 
-##### Neural Networks
+### Neural Networks
 
 - [Preceptrons AKA Neurons](https://github.com/Gl00ria/AI_4_US/blob/main/Neural_Networks/00_preceptrons.md)
 - [Multi-Layer Preceptrons 'MLP' AKA Feed-Forward Networks 'FFN'](https://github.com/Gl00ria/AI_4_US/blob/main/Neural_Networks/01_MLP_aka_FFN.md)
@@ -53,14 +53,14 @@ Now, following the [KISS principle](https://en.wikipedia.org/wiki/KISS_principle
 
 ---
 
-##### Generative AI
+### Generative AI
 
 - [Generative AI Definition](https://github.com/Gl00ria/AI_4_US/blob/main/Generative_AI/00_GenAI_Definition.md)
 - [Generative AI Techniques](https://github.com/Gl00ria/AI_4_US/blob/main/Generative_AI/01_GenAI_Techniques.md)
 
 ---
 
-##### Retrieval Augmented Generation (RAG)
+### Retrieval Augmented Generation (RAG)
 
 - [What is RAG?](https://github.com/Gl00ria/AI_4_US/blob/main/RAG/00_RAG_definition.md)
 - [Victor Stores OR VictorDB](https://github.com/Gl00ria/AI_4_US/blob/main/RAG/VictorDB.md)
@@ -71,7 +71,7 @@ Now, following the [KISS principle](https://en.wikipedia.org/wiki/KISS_principle
 
 ---
 
-##### Prompt Engineering
+### Prompt Engineering
 
 - [Prompt Engineering](https://github.com/Gl00ria/AI_4_US/blob/main/Prompt_Engineering/00_Prompt_Eng_Def.md)
 - [Prompt Engineering Techniques](https://github.com/Gl00ria/AI_4_US/blob/main/Prompt_Engineering/01_Prompt_Eng_Techniques.md)
@@ -81,27 +81,27 @@ Now, following the [KISS principle](https://en.wikipedia.org/wiki/KISS_principle
 
 ---
 
-##### Context Engineering
+### Context Engineering
 
 - [ICM_vs_OKF](https://github.com/Gl00ria/AI_4_US/blob/main/Context_Engineering/ICM_vs_OKF.md)
 
 ---
 
-##### Model Context Protocol (MCP)
+### Model Context Protocol (MCP)
 
 - [Introduction to MCP](https://github.com/Gl00ria/AI_4_US/blob/main/MCP/00_Intro.md)
 
 ---
 
-##### Hands On Practice
+### Hands On Practice
 
 - [Intro to Local AI](https://github.com/Gl00ria/AI_4_US/blob/main/Hands_On_Practice/Intro.md)
 
 ---
 
-### Tools
+## Tools
 
-##### Claude
+### Claude
 
 - [Research Mode](https://github.com/Gl00ria/AI_4_US/blob/main/Tools/Claude/Research_Mode.md)
 - [Enterprise Search](https://github.com/Gl00ria/AI_4_US/blob/main/Tools/Claude/Enterprise_Search.md)
@@ -110,27 +110,28 @@ Now, following the [KISS principle](https://en.wikipedia.org/wiki/KISS_principle
 - [Summary](https://github.com/Gl00ria/AI_4_US/blob/main/Tools/Claude/Summary.md)
 - [01_Courses](https://github.com/Gl00ria/AI_4_US/blob/main/Tools/Claude/01_Courses.md)
 
-##### [OpenCode](https://opencode.ai/docs/)
+### [OpenCode](https://opencode.ai/docs/)
 
 - [00_Intro](https://github.com/Gl00ria/AI_4_US/blob/main/Tools/Opencode/00_Intro.md)
 - [Config](https://github.com/Gl00ria/AI_4_US/blob/main/Tools/Opencode/config.md)
 - [Usage](https://github.com/Gl00ria/AI_4_US/blob/main/Tools/Opencode/usage.md)
 
-##### Skills
+### Skills
 
 - [graphify](https://github.com/Gl00ria/AI_4_US/blob/main/Tools/Skills/tokens_n_performance/graphify.md)
 
 ---
 
-##### Scripts
+### Scripts
 
 - [Calculate Requirements](https://github.com/Gl00ria/AI_4_US/blob/main/scripts/calc_reqs.py): Roughly estimate the GBs required to run a model.
 - [Preceptrons Calculator](https://github.com/Gl00ria/AI_4_US/blob/main/scripts/preceptron.py)
 - [Multi Layer Preceptrons 'MLP'](https://github.com/Gl00ria/AI_4_US/blob/main/scripts/MLP.py)
+- [Small LLM Training](https://github.com/Gl00ria/AI_4_US/blob/main/scripts/llm_training.py)
 
 ---
 
-##### Misc
+### Misc
 
 - [Prompt Engineering VS RAG VS Fine-Tuning](https://github.com/Gl00ria/AI_4_US/blob/main/Misc/PromptEng_RAG_FineTuning.md)
 - [Python](https://github.com/Gl00ria/AI_4_US/blob/main/Misc/Python.md)
