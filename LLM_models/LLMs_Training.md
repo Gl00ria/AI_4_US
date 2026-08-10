@@ -5,7 +5,7 @@
 >
 > Below image is from [LLMs-From Scratch](https://github.com/rasbt/LLMs-from-scratch)
 
-## ![[../assets/model_training.png]]
+## ![Model Training Cycle](../assets/model_training.png)
 
 To Clear things up: For **Machine Learning Models**, data has to be labeled. _BUT,_ in case of LLMs? they are self-supervised. The model generates its own labels based on the input data.
 

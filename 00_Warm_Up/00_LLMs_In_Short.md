@@ -1,4 +1,4 @@
-LLMs are a developed **Deep Neural Networks**, ushered in **Neural Language Processing (NLP)** . They have the capability to (understand, process, interpret) human language. Doing that by utilizing The [[./00_Transformers.md]]
+LLMs are a developed **Deep Neural Networks**, ushered in **Neural Language Processing (NLP)** . They have the capability to (understand, process, interpret) human language. Doing that by utilizing The [Transformers](./00_Transformers.md)
 Architecture.
 
 > **Deep Neural Networks** are a subset of **Machine Learning 'ML'** and **Artificial Intelligence 'AI'**, focused on **Neural Networks**.
