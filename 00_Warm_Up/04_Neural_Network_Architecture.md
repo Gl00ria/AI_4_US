@@ -24,7 +24,7 @@ Specialized neural networks designed for processing grid-like data (e.g., images
 
 ---
 
-#### **Transformers:**
+#### **[Transformers](https://github.com/Gl00ria/AI_4_US/blob/main/00_Warm_Up/00_Transformers.md):**
 
 This one's used in modern **LLMs** like (GPT, Gemini), it handles the sequences without the overhead of **LSTNN**, which enhances the scalability & performance in processing large volumes of text.
 
