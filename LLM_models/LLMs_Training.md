@@ -1,6 +1,7 @@
 #### General Idea on how LLMs are trained
 
 > **LARGE** Raw/Unlabeled Dataset -> Train -> Pretrained Model == Gen AI
+>
 > **LARGE** Raw/Unlabeled Dataset -> Train -> Pretrained Model -> Labeled Dataset -> Train == Fine-Tuned LLM
 >
 > Below image is from [LLMs-From Scratch](https://github.com/rasbt/LLMs-from-scratch)
