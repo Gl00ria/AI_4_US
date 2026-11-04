@@ -185,4 +185,4 @@ While the hook in the **Build stage** used as guardrails, here hooks can be used
 ###### Resources
 
 - [Mattpocock](https://github.com/mattpocock/skills)
-- [Claude: The AI Native SDLC Playbook](https://claude.com/resources/articles/the-ai-native-sdlc-playbooklc-playbook)
+- [Claude: The AI Native SDLC Playbook](https://claude.com/resources/articles/the-ai-native-sdlc-playbook)
