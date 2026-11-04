@@ -10,6 +10,8 @@ Now, following the [KISS principle](https://en.wikipedia.org/wiki/KISS_principle
 
 **BUT!!!** keep in mind, work with AI, rather than copying & pasting with eyes closed. **'BUILD with AI, UPSCALE with Human Experience'**
 
+> I really suggest using [Obsidian](https://obsidian.md/) while navigating the repo
+
 # ToC
 
 ### Warm Up
@@ -34,7 +36,7 @@ Now, following the [KISS principle](https://en.wikipedia.org/wiki/KISS_principle
 ### LLM Models Types/Architectures
 
 - [Meaning and Features](https://github.com/Gl00ria/AI_4_US/blob/main/LLM_Models/00_Meaning_and_Features.md)
-- [Dense Models](https://github.com/Gl00ria/AI_4_US/blob/main/LLM_Models/Dense_Models.md)
+- [Dense Models](https://github.com/Gl00ria/AI_4_US/blob/main/LLM_models/Dense_Models.md)
 - [Mixture Of Experts _MoE_](https://github.com/Gl00ria/AI_4_US/blob/main/LLM_Models/MoE_Models.md)
 - [GPT](https://github.com/Gl00ria/AI_4_US/blob/main/LLM_Models/GPT_Model.md)
 - [Multi-Token Prediction _MTP_](https://github.com/Gl00ria/AI_4_US/blob/main/LLM_Models/MTP_Models.md)
@@ -80,14 +82,16 @@ Now, following the [KISS principle](https://en.wikipedia.org/wiki/KISS_principle
 - [Prompt Engineering](https://github.com/Gl00ria/AI_4_US/blob/main/Prompt_Engineering/00_Prompt_Eng_Def.md)
 - [Prompt Engineering Techniques](https://github.com/Gl00ria/AI_4_US/blob/main/Prompt_Engineering/01_Prompt_Eng_Techniques.md)
 - [Prompt Engineering Best Practice](https://github.com/Gl00ria/AI_4_US/blob/main/Prompt_Engineering/02_Prompt_Eng_Best_Practice.md)
-- [Prompt Engineering Troubleshooting Guide](https://github.com/Gl00ria/AI_4_US/blob/main/MCP/00_Intro.md)
-- [Loop Engineering](https://github.com/Gl00ria/AI_4_US/blob/main/MCP/Loop_Engineering.md)
+- [Prompt Engineering Troubleshooting Guide](https://github.com/Gl00ria/AI_4_US/blob/main/Prompt_Engineering/03_Prompt_Eng_Troubleshooting.md)
+- [Loop Engineering](https://github.com/Gl00ria/AI_4_US/blob/main/Prompt_Engineering/Loop_Engineering.md)
 
 ---
 
 ### Context Engineering
 
-- [ICM_vs_OKF](https://github.com/Gl00ria/AI_4_US/blob/main/Context_Engineering/ICM_vs_OKF.md)
+- [Context Engineering Definition](https://github.com/Gl00ria/AI_4_US/blob/main/Context_Engineering/00_ctx_eng_def.md)
+- [ICM](https://github.com/Gl00ria/AI_4_US/blob/main/Context_Engineering/ICM_vs_OKF.md)
+- [OKF](https://github.com/Gl00ria/AI_4_US/blob/main/Context_Engineering/OKF.md)
 
 ---
 
@@ -105,7 +109,7 @@ Now, following the [KISS principle](https://en.wikipedia.org/wiki/KISS_principle
 
 ## Tools
 
-### Claude
+### Anthropic:
 
 - [Research Mode](https://github.com/Gl00ria/AI_4_US/blob/main/Tools/Claude/Research_Mode.md)
 - [Enterprise Search](https://github.com/Gl00ria/AI_4_US/blob/main/Tools/Claude/Enterprise_Search.md)
@@ -113,6 +117,7 @@ Now, following the [KISS principle](https://en.wikipedia.org/wiki/KISS_principle
 - [Claude Cowork](https://github.com/Gl00ria/AI_4_US/blob/main/Tools/Claude/Claude_Cowork.md)
 - [Summary](https://github.com/Gl00ria/AI_4_US/blob/main/Tools/Claude/Summary.md)
 - [01_Courses](https://github.com/Gl00ria/AI_4_US/blob/main/Tools/Claude/01_Courses.md)
+- [AI_Native_SDLC](https://github.com/Gl00ria/AI_4_US/blob/main/Tools/Claude/SDLC.md)
 
 ### [OpenCode](https://opencode.ai/docs/)
 
