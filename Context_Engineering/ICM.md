@@ -16,13 +16,3 @@ Organize AI workspaces and multi-step agent workflows using folders and Markdown
 
 - Context Engineering
 - Workflow Design
-
-## [OKF](https://github.com/GoogleCloudPlatform/knowledge-catalog/blob/main/okf/SPEC.md) by Google
-
-### Purpose: 'Controls AI Knowledge
-
-A structured specification format for describing knowledge, requirements, schemes, and machine-readable information. So, Instead of organizing work, it organizes knowledge.
-
-### Helpful for
-
-- Specifications
