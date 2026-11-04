@@ -109,7 +109,7 @@ Now, following the [KISS principle](https://en.wikipedia.org/wiki/KISS_principle
 
 ## Tools
 
-### Anthropic:
+### Anthropic
 
 - [Research Mode](https://github.com/Gl00ria/AI_4_US/blob/main/Tools/Claude/Research_Mode.md)
 - [Enterprise Search](https://github.com/Gl00ria/AI_4_US/blob/main/Tools/Claude/Enterprise_Search.md)
@@ -117,7 +117,7 @@ Now, following the [KISS principle](https://en.wikipedia.org/wiki/KISS_principle
 - [Claude Cowork](https://github.com/Gl00ria/AI_4_US/blob/main/Tools/Claude/Claude_Cowork.md)
 - [Summary](https://github.com/Gl00ria/AI_4_US/blob/main/Tools/Claude/Summary.md)
 - [01_Courses](https://github.com/Gl00ria/AI_4_US/blob/main/Tools/Claude/01_Courses.md)
-- [AI_Native_SDLC](https://github.com/Gl00ria/AI_4_US/blob/main/Tools/Claude/SDLC.md)
+- [AI_Native_SDLC](https://github.com/Gl00ria/AI_4_US/blob/main/Tools/Claude/AI_Native_SDLC.md)
 
 ### [OpenCode](https://opencode.ai/docs/)
 
